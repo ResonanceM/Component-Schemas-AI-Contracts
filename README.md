@@ -1,4 +1,4 @@
-# Component Schema & AI Contracts
+# Component Schemas & AI Contracts
 
 A Claude skill for designing strict Zod/JSON metadata contracts that map a React (or other) design system to LLM function-calling tools — via MCP and the Vercel AI SDK — so AI agents generate deterministic, accessible, brand-compliant UI blocks with zero code hallucinations.
 
